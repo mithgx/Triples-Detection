@@ -1,0 +1,5 @@
+train: X:\mith\COLLEGE\PROJECTS\Capstone\2\train\images
+val: X:\mith\COLLEGE\PROJECTS\Capstone\2\valid\images
+
+nc: 2
+names: ['valid', 'invalid']
